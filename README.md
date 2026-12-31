@@ -12,3 +12,13 @@
 ```
 
 **MBR Override bootlocker — Written in Go**
+ build instructions open build.bat optional edit text of first screen and mbr screen
+
+ 
+ edit main.go:
+
+cfg.BootText = readLine(r)
+
+to:
+
+cfg.BootText = "YOUR MBR TEXT HERE"
